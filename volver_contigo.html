@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#180f25" />
+  <title>Una pregunta desde mi corazón ❤️</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap');
+    :root{--pink:#ff6b9b;--rose:#ffbdd1;--cream:#fff7f6;--dark:#180f25;--glass:rgba(255,255,255,.09)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100svh;color:var(--cream);font-family:'DM Sans',Arial,sans-serif;background:radial-gradient(circle at 50% 0%,#693451 0%,transparent 48%),linear-gradient(155deg,#21132f 0%,#180f25 65%,#351a34 100%);overflow-x:hidden}
+    .stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+    .stars{background-image:radial-gradient(#ffffff77 1px,transparent 1px),radial-gradient(#ffffff44 1px,transparent 1px);background-size:83px 83px,131px 131px;background-position:12px 27px,56px 8px;opacity:.37}
+    .float-heart{position:absolute;bottom:-45px;animation:rise linear forwards;opacity:0;filter:drop-shadow(0 0 9px #ff80a677)}
+    @keyframes rise{10%{opacity:.7}90%{opacity:.55}100%{opacity:0;transform:translate(var(--drift),-110vh) rotate(28deg)}}
+    main{min-height:100svh;display:grid;place-items:center;padding:32px 18px;position:relative;z-index:1}
+    .panel{width:min(100%,620px);padding:clamp(28px,6vw,54px) clamp(22px,6vw,48px);border:1px solid #ffffff29;background:linear-gradient(145deg,#ffffff18,#ffffff08);box-shadow:0 25px 90px #0007;backdrop-filter:blur(14px);border-radius:28px;text-align:center;animation:appear .8s ease both}
+    @keyframes appear{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    .eyebrow{font-size:.73rem;text-transform:uppercase;letter-spacing:.29em;color:#ffd1de;font-weight:700}
+    h1,h2{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.08;margin:14px 0 20px;color:#ffe1e9;text-shadow:0 4px 24px #fb6c9e42}
+    h1{font-size:clamp(3.5rem,10vw,5.3rem)}h2{font-size:clamp(3rem,8vw,4.5rem)}
+    p{line-height:1.8;color:#ffe8ee;font-size:1rem}
+    .sub{max-width:440px;margin:0 auto 25px}
+    .envelope{display:block;margin:35px auto 28px;width:210px;height:145px;position:relative;cursor:pointer;border:0;background:transparent;filter:drop-shadow(0 13px 19px #0005);transition:transform .3s}
+    .envelope:hover{transform:translateY(-7px) rotate(-2deg)}
+    .envelope .base{position:absolute;inset:0;background:#f6a9c3;border-radius:5px 5px 12px 12px}
+    .envelope .fold{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 62%);background:#ffe2e9;z-index:2}
+    .envelope .front{position:absolute;inset:0;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);background:linear-gradient(145deg,#fac0d2,#ed8caf);z-index:3;border-radius:0 0 12px 12px}
+    .envelope .seal{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);font-size:38px;z-index:4;text-shadow:0 3px 6px #ab426a55}
+    button{font:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+    .primary{background:linear-gradient(120deg,#ff6197,#ff9ab8);border:0;border-radius:100px;padding:14px 29px;color:#34152c;font-weight:700;box-shadow:0 10px 28px #ff57864b}
+    button:hover{transform:translateY(-2px)}button:focus-visible{outline:3px solid white;outline-offset:4px}
+    .secondary{border:1px solid #ffd0df85;background:#ffffff15;color:#fff3f6;border-radius:100px;padding:13px 24px}
+    .hidden{display:none!important}
+    .letter{background:#fff8f7;color:#513044;border-radius:14px;padding:clamp(24px,5vw,39px);text-align:left;box-shadow:0 15px 40px #0003;position:relative;animation:appear .65s ease}
+    .letter:before{content:'♥';position:absolute;right:23px;top:15px;color:#ed9ab5;font-size:24px}
+    .letter p{color:#614258;font-size:1rem;line-height:1.9;margin:0 0 16px}
+    .letter p:last-child{margin-bottom:0}
+    .signature{font-family:'Great Vibes',cursive;font-size:2.1rem!important;color:#bd4b7a!important;text-align:right}
+    .question{font-size:1.12rem!important;font-weight:700;color:#ffe3eb!important;margin:24px auto 21px;max-width:460px}
+    .actions{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+    .fine{font-size:.78rem;color:#ddbfcc;margin-top:22px;line-height:1.5}
+    .big-heart{font-size:4.6rem;animation:beat 1.2s infinite;display:inline-block;margin:0 0 12px}
+    @keyframes beat{0%,100%{transform:scale(1)}20%{transform:scale(1.14)}40%{transform:scale(1)}}
+    .response{padding-top:15px;animation:appear .65s ease}
+    .response p{max-width:480px;margin:0 auto 24px}
+    .linklike{display:inline-block;margin-top:19px;color:#ffe4ec;background:transparent;border:0;text-decoration:underline;text-underline-offset:4px;font-size:.87rem}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+  .actions{flex-wrap:wrap;align-items:center;justify-content:center;gap:16px}
+    #yes{transition:font-size .3s,padding .3s;max-width:100%;white-space:normal}
+    #no{transition:transform .35s;position:relative}
+    #tease{min-height:1.5em;color:#ffe4ec;margin:12px 0;}
+    </style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div><div class="hearts" id="hearts" aria-hidden="true"></div>
+  <main>
+    <section class="panel" id="welcome">
+      <div class="eyebrow">Hay algo que quiero decirte</div>
+      <h1>Para ti, mi amor</h1>
+      <p class="sub">Hay palabras que el corazón guarda por mucho tiempo… y hoy quiero compartirlas contigo.</p>
+      <button class="envelope" id="envelope" aria-label="Abrir carta">
+        <span class="base"></span><span class="fold"></span><span class="front"></span><span class="seal">❤️</span>
+      </button>
+      <button class="primary" id="open">Abre mi carta 💌</button>
+    </section>
+
+    <section class="panel hidden" id="message">
+      <div class="eyebrow">Desde lo más sincero de mí</div>
+      <h2>Mi carta para ti</h2>
+      <div class="letter">
+        <p>Mi amor,</p>
+        <p>Yo la fregué. Te mentí cuando merecías toda mi sinceridad y lastimé a la mujer que amo. No tengo excusas, solo quiero pedirte perdón de corazón.</p>
+        <p>Me duele haberte fallado y haber dañado tu confianza. <strong>Te prometo que no volveré a mentirte.</strong> Quiero demostrártelo con hechos, no solo con palabras.</p>
+        <p>Extraño tus abrazos, tu sonrisa y esos momentos tan nuestros. Te amo y quiero volver a construir algo bonito contigo, sin mentiras y con mucho amor.</p>
+        <p>No puedo cambiar lo que hice, pero sí puedo cambiar mi manera de actuar. Ojalá me des la oportunidad de demostrarte que puedo hacerlo mejor y volver a caminar de tu mano.</p>
+        <p class="signature">Con todo mi amor, yo ❤️</p>
+      </div>
+      <p class="question">¿Quieres volver a ser mi mujer y escribir una nueva historia conmigo? ❤️</p>
+      <div class="actions"><button class="primary" id="yes">Sí, intentémoslo ❤️</button><button class="secondary" id="no">No</button></div><p id="tease" aria-live="polite"></p>
+      <button class="linklike" id="close-letter">Cerrar carta</button>
+    </section>
+
+    <section class="panel hidden response" id="answer" aria-live="polite">
+      <span class="big-heart" id="answer-heart">❤️</span>
+      <h2 id="answer-title"></h2>
+      <p id="answer-text"></p>
+      <button class="primary" id="copy">Copiar mi respuesta</button>
+      <button class="linklike" id="back">Volver a leer la carta</button>
+      <p class="fine" id="copy-status" role="status"></p>
+    </section>
+  </main>
+  <script>
+    const $=id=>document.getElementById(id);
+    const pages=['welcome','message','answer'];
+    const show=id=>{pages.forEach(p=>$(p).classList.toggle('hidden',p!==id));window.scrollTo({top:0,behavior:'smooth'});};
+    $('envelope').addEventListener('click',()=>show('message'));
+    $('open').addEventListener('click',()=>show('message'));
+    let reply='';
+    function answer(yes){
+      $('answer-heart').textContent=yes?'💞':'💗';
+      $('answer-title').textContent=yes?'Gracias por esta oportunidad':'Te entiendo, mi amor';
+      reply=yes?'Sí, quiero que intentemos reconstruir nuestra relación, paso a paso. ❤️':'Prefiero no intentarlo ahora. 💗';
+      $('answer-text').textContent=yes?'Gracias por darme esta oportunidad, mi amor. Sé que recuperar tu confianza depende de mis acciones. Voy a cuidar esta oportunidad con sinceridad, respeto y amor. ❤️':'Gracias por leer mi carta. Respeto tu decisión y tus sentimientos. Gracias por escucharme. 💗';
+      $('copy-status').textContent='';
+      show('answer');
+      if(yes)burst();
+    }
+    $('yes').addEventListener('click',()=>answer(true));
+    let attempts=0;
+    const phrases=['¿Estás segura? 🥺','¿Y si lo intentamos una vez más? ❤️','Quiero volver a verte sonreír 💕','¿Una nueva oportunidad para nosotros?','Mi corazón todavía te elige ❤️'];
+    $('no').addEventListener('click',()=>{
+      attempts++;
+      const level=Math.min(attempts,7);
+      $('yes').style.fontSize=(1+level*.32)+'rem';
+      $('yes').style.padding=(14+level*7)+'px '+(29+level*3)+'px';
+      $('no').style.transform=`translateX(${attempts%2?12:-12}px) scale(${Math.max(.75,1-level*.045)})`;
+      $('tease').textContent=phrases[(attempts-1)%phrases.length];
+      burst();
+    });
+    $('close-letter').addEventListener('click',()=>show('welcome'));
+    $('back').addEventListener('click',()=>show('message'));
+    $('copy').addEventListener('click',async()=>{
+      try{await navigator.clipboard.writeText(reply);$('copy-status').textContent='Respuesta copiada ❤️';}
+      catch{$('copy-status').textContent='Selecciona y copia la respuesta de arriba.';}
+    });
+    function heart(extra=false){
+      const el=document.createElement('span');el.className='float-heart';el.textContent=['♥','💗','💕','♡'][Math.floor(Math.random()*4)];
+      el.style.left=Math.random()*100+'%';el.style.fontSize=(extra?18+Math.random()*22:11+Math.random()*15)+'px';
+      el.style.setProperty('--drift',(Math.random()*180-90)+'px');
+      el.style.animationDuration=(extra?3:7+Math.random()*7)+'s';
+      $('hearts').appendChild(el);el.addEventListener('animationend',()=>el.remove());
+    }
+    function burst(){for(let i=0;i<25;i++)setTimeout(()=>heart(true),i*75);}
+    for(let i=0;i<12;i++)setTimeout(heart,i*290);
+    setInterval(()=>{if(document.visibilityState==='visible'&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches)heart();},900);
+  </script>
+</body>
+</html>
